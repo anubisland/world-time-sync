@@ -12,3 +12,7 @@
 
 ---
 تطوير شركة **AnubisLand**
+
+## Hosting
+
+Served at https://world-time.elwazir.org (self-hosted). Deploy with `scripts/deploy_elwazir.sh`.
