@@ -9,6 +9,12 @@
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <meta name="apple-mobile-web-app-title" content="توقيت العالم" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="توقيت العالم الذكي | World Time Sync" />
+  <meta property="og:description" content="حوّل وقارن التوقيت بين مدن العالم وخطط لاجتماعاتك - World time converter and meeting planner." />
+  <meta property="og:url" content="https://world-time.elwazir.org/" />
+  <meta property="og:image" content="https://world-time.elwazir.org/icons/icon-512.png" />
+  <meta name="twitter:card" content="summary" />
   <link rel="manifest" href="manifest.json" />
   <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png" />
   <link rel="apple-touch-icon" href="icons/icon-192.png" />
@@ -51,8 +57,8 @@
           <option value="18px" data-i18n="sizeLg">حجم: كبير</option>
           <option value="20px" data-i18n="sizeXl">حجم: كبير جداً</option>
         </select>
-        <button id="btnLang" class="btn-icon" type="button">🌐 EN</button>
-        <button id="btnTheme" class="btn-icon" type="button">🌙</button>
+        <button id="btnLang" class="btn-icon" type="button" aria-label="Language / اللغة">🌐 EN</button>
+        <button id="btnTheme" class="btn-icon" type="button" aria-label="Theme / المظهر">🌙</button>
       </div>
     </div>
   </header>
@@ -79,7 +85,7 @@
         </div>
         <div class="ref-city-switcher">
           <div class="search-wrap">
-            <input type="text" id="refSearchInput" class="search-input" autocomplete="off" data-i18n-placeholder="changeRefPlaceholder" placeholder="ابحث لتغيير المدينة المرجعية..." />
+            <input type="text" id="refSearchInput" aria-label="Reference city / المدينة المرجعية" class="search-input" autocomplete="off" data-i18n-placeholder="changeRefPlaceholder" placeholder="ابحث لتغيير المدينة المرجعية..." />
             <div id="refSearchDropdown" class="search-dropdown hidden"></div>
           </div>
           <button type="button" id="btnUseMyTz" class="btn-glass" data-i18n="useMyTzBtn">🧭 توقيت جهازي</button>
@@ -110,7 +116,7 @@
               <span data-i18n="sliderLabel">شريط التمرير الذكي (اسحب لتجربة أي ساعة في اليوم):</span>
               <button type="button" id="btnResetNow" class="btn-glass" style="padding:3px 9px; font-size:0.75rem;" data-i18n="resetNowBtn">↺ العودة للآن</button>
             </div>
-            <input type="range" id="timeSlider" class="time-slider" min="0" max="1425" step="15" value="720" />
+            <input type="range" id="timeSlider" aria-label="Time of day / الوقت" class="time-slider" min="0" max="1425" step="15" value="720" />
           </div>
         </div>
       </div>
@@ -121,7 +127,7 @@
       <div class="add-city-panel">
         <div class="add-city-row">
           <div class="search-wrap" style="flex:1;">
-            <input type="text" id="targetSearchInput" class="search-input" autocomplete="off" data-i18n-placeholder="searchCityPlaceholder" placeholder="ابحث باسم المدينة، الدولة، أو المنطقة الزمنية (مثال: لندن، طوكيو، الرياض، +3)..." />
+            <input type="text" id="targetSearchInput" aria-label="Add city / إضافة مدينة" class="search-input" autocomplete="off" data-i18n-placeholder="searchCityPlaceholder" placeholder="ابحث باسم المدينة، الدولة، أو المنطقة الزمنية (مثال: لندن، طوكيو، الرياض، +3)..." />
             <div id="targetSearchDropdown" class="search-dropdown hidden"></div>
           </div>
           <button type="button" id="btnClearTargets" class="btn-secondary" data-i18n="clearAllBtn">🗑️ مسح الكل</button>

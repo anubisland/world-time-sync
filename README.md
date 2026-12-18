@@ -16,3 +16,15 @@
 ## Hosting
 
 Served at https://world-time.elwazir.org (self-hosted). Deploy with `scripts/deploy_elwazir.sh`.
+
+## Run locally
+
+No build step or dependencies — it is a plain static site:
+
+```bash
+python3 -m http.server 8080   # then open http://localhost:8080/
+```
+
+## Deploy
+
+`scripts/deploy_elwazir.sh` copies the runtime files (`index.html`, `styles.css`, `manifest.json`, `sw.js`, `js/`, `icons/`) to the server over Cloudflare Access SSH. When changing cached assets, bump `CACHE_NAME` in `sw.js` (and the `styles.css?v=` query) so installed PWAs pick up the update.
